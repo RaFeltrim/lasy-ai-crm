@@ -1,5 +1,9 @@
 # Lasy CRM
 
+> **Status (17/12/2026):** produto próprio de Rafael Feltrim, pausado desde mai/2026 — protótipo de portfólio, sem operação/cliente ativo. Diferenciação: CRM de leads com pipeline Kanban, import/export CSV/XLSX e testes Vitest+Playwright, construído como evidência full-stack (Next.js + Supabase) do portfólio QA/SDET.
+>
+> ⚠️ **Nota de dependência:** `xlsx` está em `^0.18.5` (versão antiga, sem correções recentes no npm). Atualizar/substituir antes de qualquer uso em produção com arquivos de terceiros.
+
 A modern, full-stack Customer Relationship Management (CRM) system built with Next.js 14, Supabase, and TypeScript.
 
 ## 🚀 Features
